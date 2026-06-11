@@ -1,0 +1,19 @@
+﻿{
+  "version": "1.0.0",
+  "release_date": "2026-06-12",
+  "min_upstream": "2026-06-08",
+  "changelog": "https://linux.uura.cn/archives/update-1-0-0",
+  "scripts": {
+    "change-source": "1.0.0",
+    "enable-zram": "1.0.0",
+    "mount-disk": "1.0.0",
+    "install-tools": "1.0.0",
+    "system-info": "1.0.0"
+  },
+  "upstream": {
+    "name": "LinuxMirrors",
+    "author": "SuperManito",
+    "url": "https://github.com/SuperManito/LinuxMirrors",
+    "license": "MIT"
+  }
+}
